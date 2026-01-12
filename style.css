@@ -1,0 +1,175 @@
+/* =====================
+   GLOBAL THEME
+===================== */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: navy;
+  color: white;
+}
+
+/* Layout container */
+.layout {
+  display: flex;
+  width: 95%;
+  max-width: 1300px;
+  margin: 40px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* =====================
+   SIDEBAR (LEFT)
+===================== */
+
+.profile {
+  width: 30%;
+  padding: 35px;
+  text-align: center;
+  background: linear-gradient(to bottom, midnightblue, darkslateblue);
+}
+
+/* Profile image with glow */
+.profile img {
+  width: 160px;
+  border-radius: 50%;
+  border: 4px solid violet;
+  box-shadow: 0 0 25px violet;
+  transition: transform 0.4s ease;
+}
+
+/* 3D hover tilt */
+.profile img:hover {
+  transform: scale(1.05) rotateZ(1deg);
+}
+
+.profile h2 {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+.profile p {
+  color: lightgray;
+  margin-bottom: 20px;
+}
+
+/* Contact links */
+.contact a {
+  display: block;
+  margin: 10px 0;
+  color: lavender;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact a:hover {
+  color: violet;
+  transform: translateX(5px);
+}
+
+/* =====================
+   MAIN CONTENT (RIGHT)
+===================== */
+
+.content {
+  width: 70%;
+  padding: 45px;
+}
+
+/* =====================
+   NAV TABS
+===================== */
+
+.tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.tabs button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Hover lift */
+.tabs button:hover {
+  transform: translateY(-4px);
+  background: violet;
+  box-shadow: 0 10px 25px rgba(238,130,238,0.6);
+}
+
+/* =====================
+   CONTENT BOXES
+===================== */
+
+.box {
+  display: none;
+  padding: 35px;
+  border-radius: 18px;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  font-size: 17px;
+  line-height: 1.7;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.box.active {
+  display: block;
+}
+
+/* Section animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Headings */
+.box h3, .box h4 {
+  color: violet;
+}
+
+/* =====================
+   SKILLS LIST
+===================== */
+
+.chips li {
+  margin-bottom: 10px;
+}
+
+
+.resume-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 26px;
+  background: violet;
+  color: black;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px violet;
+}
+
+
+.resume-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px violet;
+}
+
+
